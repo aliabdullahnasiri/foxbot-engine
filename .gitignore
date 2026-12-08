@@ -1,0 +1,38 @@
+# prowl-agent: derived state
+.prowl/index.db*
+.prowl/index-refresh.lock
+.prowl/cache/
+.prowl/logs/
+.prowl/editor/
+.prowl/setup-applies.json
+.prowl-setup.lock
+# /prowl-agent: derived state
+
+# Python environment, builds and test output
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+/build/
+/dist/
+.coverage
+.coverage.*
+htmlcov/
+
+# Local credentials and runtime state
+.env
+.env.*
+!.env.example
+*.session
+*.session-journal
+*.session-wal
+*.session-shm
+celerybeat-schedule*
+/.aws/
+credentials.json
+*.key
+*.p12
+*.pfx
+.claude/settings.local.json
